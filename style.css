@@ -1,0 +1,77 @@
+/* General styling */
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 0;
+}
+
+.todo-container {
+  background: #fff;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  width: 95%;
+  max-width: 520px;
+}
+
+h2 { text-align: center; margin: 0 0 6px 0; color: #333; }
+
+.subtitle { text-align: center; color: #555; margin: 0 0 18px 0; font-size: 0.95em; }
+
+.input-area {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+#todo-input {
+  flex: 1;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1.8px solid #ddd;
+  outline: none;
+}
+#todo-input:focus { border-color: #6c63ff; }
+
+#add-btn {
+  padding: 10px 16px;
+  background: #6c63ff;
+  color: white; border: none; border-radius: 8px;
+  cursor: pointer; font-weight: 600;
+}
+#add-btn:hover { transform: translateY(-1px); }
+
+#todo-list { list-style: none; padding: 0; margin: 0 0 14px 0; }
+
+#todo-list li {
+  background: #fafafa;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  transition: background 0.15s;
+}
+#todo-list li .todo-main { display:flex; align-items:center; gap:10px; justify-content:space-between; }
+.todo-text { flex: 1; margin-left: 6px; word-break: break-word; }
+
+.todo-date {
+  font-size: 0.82em; color: #777; margin-top:8px; margin-left: 34px;
+}
+
+.delete-btn {
+  background: #ff4b5c; color: white; border: none; padding: 6px 10px; border-radius: 7px; cursor:pointer;
+}
+.delete-btn:hover { opacity: 0.95; }
+
+.bottom-controls { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:8px; }
+#clear-all { background:#e35d5d; border:none; color:white; padding:8px 10px; border-radius:8px; cursor:pointer; }
+#clear-all:hover { opacity:0.95; }
+
+#status-msg { color: #333; font-size: 0.9em; }

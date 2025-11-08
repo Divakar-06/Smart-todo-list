@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Divakar's To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="todo-container">
+    <h2>📝 Divakar's To-Do List</h2>
+    <p class="subtitle">Plan your day — tasks are saved locally with date & time.</p>
+
+    <div class="input-area">
+      <input id="todo-input" type="text" placeholder="Enter your task..." />
+      <button id="add-btn">Add</button>
+    </div>
+
+    <ul id="todo-list"></ul>
+
+    <div class="bottom-controls">
+      <span id="status-msg"></span>
+      <button id="clear-all">Clear All</button>
+    </div>
+  </div>
+
+  <!-- Script placed at end, but we still use DOMContentLoaded for safety -->
+  <script src="script.js"></script>
+</body>
+</html>
